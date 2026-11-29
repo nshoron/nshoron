@@ -1,12 +1,14 @@
-👋 Hi, I’m Nasrum Sharon
+👋 Hi, I'm Nasrum Sharon
 
-🎓 Computer Science Student at American International University–Bangladesh (AIUB)
+🎓 Computer Science & Engineering Student at American International University–Bangladesh (AIUB)
 
-💻 Currently learning Web Development & Programming
+💼 Junior Software Engineer at THE ICT HUB LTD.
 
-🚀 Passionate about building, optimizing, and improving software systems
+💻 Involved in developing and maintaining ERP solutions, focusing on business processes, system functionality, and software optimization.
 
-📈 Interested in problem-solving, system design, and continuous learning
+🚀 Passionate about building reliable, scalable, and efficient software solutions.
+
+📈 Interested in Software Engineering, System Design, Problem-Solving, and Continuous Learning.
 
 
 ## 🌐 Socials:
